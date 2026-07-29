@@ -1,0 +1,47 @@
+/* Asegura que el footer se quede abajo y centra el contenido de forma segura */
+main.container {
+    min-height: 75vh; 
+    border-color: #212529;
+    display: grid;
+    place-items: center; /* Centra el bloque del formulario perfectamente en vertical y horizontal */
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+/* El resto de tu código CSS está impecable y va a lucir genial: */
+
+.card {
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    background-color: #ffffff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    width: 100%; /* Asegura que tome el ancho del col-md-6 de Bootstrap */
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08) !important;
+}
+
+.card-title {
+    color: #212529;
+    font-weight: 600;
+}
+
+.form-label {
+    border-color: black;
+    font-weight: 500;
+    color: #495057;
+}
+
+.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.15);
+}
+
+.btn-primary {
+    padding: 10px 20px;
+    font-weight: 500;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}

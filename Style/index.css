@@ -1,0 +1,36 @@
+article.card2{
+    display: flex;
+    
+
+}
+
+.carousel-item img {
+    height: 450px;          
+    width: 100%;  
+    border-radius: 8px;       
+}
+
+.card1 {
+    max-width: 80%;         
+    margin: 20px auto;       
+}
+
+
+
+.card2 {
+    display: flex;
+    flex-direction: row;   
+    align-items: center;     
+    gap: 20px;                
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.card0 {
+    display: flex;
+    flex-direction: row;   
+    align-items: center;     
+    gap: 20px;                
+    margin-top: 30px;
+    margin-bottom: 30px;
+}

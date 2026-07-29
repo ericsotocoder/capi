@@ -1,0 +1,92 @@
+/* --- Variables globales de diseño --- */
+:root {
+  --primary-color: #0d6efd;
+  --primary-hover: #0b5ed7;
+  --dark-bg: #1e293b;
+  --light-bg: #f8fafc;
+  --border-color: #e2e8f0;
+  --text-main: #334155;
+}
+
+article{
+    margin: 30px;
+    padding: 50px;
+    align-items: center;
+}
+
+div{
+    text-align: justify;
+}
+
+h3{
+   text-align: center;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--light-bg);
+  color: var(--text-main);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1; 
+}
+
+
+
+/* --- Estilos para el Acordeón --- */
+.custom-accordion .accordion-item {
+  border: 1px solid var(--border-color);
+  border-radius: 10px !important;
+  margin-bottom: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+}
+
+.custom-accordion .accordion-button {
+  font-weight: 600;
+  color: var(--dark-bg);
+  background-color: #ffffff;
+  padding: 1.2rem;
+}
+
+.custom-accordion .accordion-button:not(.collapsed) {
+  color: var(--primary-color);
+  background-color: #f0f7ff;
+  box-shadow: none;
+}
+
+.custom-accordion .accordion-button:focus {
+  box-shadow: none;
+  border-color: rgba(13, 110, 253, 0.25);
+}
+
+.custom-accordion .accordion-body {
+  background-color: #ffffff;
+  line-height: 1.6;
+  padding: 1.25rem;
+}
+
+.custom-accordion .accordion-body ul {
+  padding-left: 1.2rem;
+  margin-bottom: 0;
+}
+
+/* --- Footer --- */
+.footer {
+  background-color: var(--dark-bg);
+  color: #cbd5e1;
+}
+
+.footer a {
+  color: #94a3b8;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer a:hover {
+  color: #ffffff;
+}
